@@ -2,6 +2,9 @@
 
 An all-in-one `.deb` package combining the legacy **Kerio Control VPN Client (`9.2.7-2921`)** daemon with a modern **Python GTK / System Tray GUI wrapper**, patched to run reliably on contemporary Ubuntu and Debian distributions.
 
+<img width="635" height="475" alt="image" src="https://github.com/user-attachments/assets/b394952d-50fe-4c13-bb03-c708301f04c5" />
+
+
 ---
 
 ## Key Fixes & Improvements
